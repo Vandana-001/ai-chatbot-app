@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Chatbot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="auth" class="card" hidden>
+    <h1>AI Chatbot</h1>
+    <p>Log in or create an account to start chatting.</p>
+    <form id="auth-form">
+      <input id="email" type="email" placeholder="Email" aria-label="Email" required>
+      <input id="password" type="password" placeholder="Password (6+ characters)" aria-label="Password" minlength="6" required>
+      <button value="login">Log in</button>
+      <button value="signup" class="secondary">Create account</button>
+    </form>
+    <p id="auth-error" class="error" role="alert"></p>
+  </main>
+
+  <main id="chat" class="card" hidden>
+    <header>
+      <div><h1>AI Chatbot</h1><small id="who"></small></div>
+      <button id="logout" class="secondary">Log out</button>
+    </header>
+    <div id="messages" aria-live="polite"></div>
+    <form id="chat-form">
+      <input id="prompt" placeholder="Ask a question" aria-label="Your question" autocomplete="off" maxlength="4000" required>
+      <button id="send">Send</button>
+    </form>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
